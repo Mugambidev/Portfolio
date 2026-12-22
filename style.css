@@ -55,7 +55,7 @@ a:hover { text-decoration-thickness: 4px; }
 .feature h3 { font-size: 34px; }
 .feature p { margin-top: 14px; }
 .feature a, .pair a, .trio a { display: inline-block; font-weight: 600; padding-block: 9px; }
-.feature a { margin-top: 10px; }
+.feature a { margin: 10px 20px 0 0; }
 .tech { color: var(--muted); }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin-top: 72px; }
 .pair img { aspect-ratio: 12 / 7; object-fit: cover; object-position: top; border: 1px solid #c9d6d4; margin-bottom: 20px; }
