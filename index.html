@@ -1,576 +1,169 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ian Mugambi | Junior Software Engineer</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ian Mugambi, software engineer</title>
+  <meta name="description" content="Ian Mugambi is a software engineer in Nairobi, Kenya, who builds mapping apps, automation and AI tools. Former land surveyor and cartographer.">
+  <meta property="og:title" content="Ian Mugambi, software engineer">
+  <meta property="og:description" content="Mapping apps, automation and AI tools, from a former land surveyor.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://portfolio-snackoverflows-projects.vercel.app/assets/geopulse.jpg">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Navigation -->
-  <nav class="navbar fixed-top">
-    <div class="container">
-      <a href="#home" class="navbar-brand">
-        <span class="logo-icon">IM</span>
-        <span class="logo-text">Ian Mugambi</span>
-      </a>
-      
-      <div class="theme-toggle">
-        <i class="fas fa-sun"></i>
-        <i class="fas fa-moon"></i>
-      </div>
-      
-      <ul class="nav-links">
-        <li><a href="#home" class="nav-link">Home</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#experience" class="nav-link">Experience</a></li>
-        <!--<li><a href="#cv" class="nav-link">CV</a></li>-->
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
-      
-      <div class="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-    </div>
-  </nav>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Header -->
-  <section id="home" class="hero" style="--delay: 1">
-    <canvas class="particles-canvas"></canvas>
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-text" data-aos="fade-right" data-aos-delay="100">
-          <h6 class="subtitle">Junior Software Engineer</h6>
-          <h1 class="title">Ian Mugambi</h1>
-          <p class="typewriter">Building digital experiences that matter</p>
-          <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">View My Work</a>
-            <a href="#contact" class="btn btn-outline">Get in Touch</a>
-          </div>
-        </div>
-        <div class="hero-image" data-aos="fade-left" data-aos-delay="300">
-          <div class="profile-frame">
-            <img src="/Resource/ian.jpeg" class="profile-img" alt="Ian Mugambi">
-            <div class="tech-icons">
-              <i class="fab fa-js-square"></i>
-              <i class="fab fa-python"></i>
-              <i class="fab fa-react"></i>
-              <i class="fab fa-node-js"></i>
-            </div>
-          </div>
-          <div class="floating-shapes">
-            <div class="shape shape-1"></div>
-            <div class="shape shape-2"></div>
-            <div class="shape shape-3"></div>
-          </div>
-        </div>
-      </div>
-      <div class="scroll-indicator">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-    </div>
-  </section>
+  <div class="hero" id="top">
+    <header class="band nav">
+      <a class="name" href="#top">Ian Mugambi</a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-  <!-- Stats -->
-  <section class="stats" style="--delay: 2">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat-card" data-aos="fade-up">
-          <h3>4+</h3>
-          <p>Years Experience</p>
-        </div>
-        <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
-          <h3>12+</h3>
-          <p>Projects Completed</p>
-        </div>
-        <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
-          <h3>100%</h3>
-          <p>Client Satisfaction</p>
-        </div>
-        <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
-          <h3>8k+</h3>
-          <p>Lines of Code</p>
+    <div class="intro">
+      <div class="lead">
+        <h1><span>I mapped land.</span> <span>Now I build software.</span></h1>
+        <p>I’m Ian, a software engineer in Nairobi. I make mapping apps, automation and AI tools, and I still check my measurements.</p>
+        <div class="actions">
+          <a class="button" href="#work">See my work</a>
+          <a class="quiet" href="/Resource/IAN%20MUGAMBI%20%E2%80%93%20CURRICULUM%20VITAE.pdf" download="Ian-Mugambi-CV.pdf">Download CV (PDF)</a>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Projects -->
-  <section id="projects" class="projects" style="--delay: 3">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <h2 class="section-title">Featured Projects</h2>
-        <p class="section-subtitle">Selected work that demonstrates my expertise</p>
-      </div>
-      
-      <div class="filter-buttons" data-aos="fade-up" data-aos-delay="100">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="javascript">JavaScript</button>
-        <button class="filter-btn" data-filter="python">Python</button>
-        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
-      </div>
-      
-      <div class="project-grid">
-        <!-- GeoPulse -->
-        <div class="project-card" data-category="javascript" data-aos="fade-up">
-          <div class="project-image">
-            <img src="/Resource/earth.jpeg" alt="GeoPulse">
-            <div class="project-links">
-              <a href="https://github.com/Mugambidev/GeoPulse" target="_blank"><i class="fab fa-github"></i></a>
-              <a href="/Resource/GeoPulse.webm" class="project-demo">Watch Demo</a>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>GeoPulse</h3>
-            <p>GeoPulse is a modern web application I developed for exploring geographic data with an interactive 3D map interface. This tool combines powerful mapping capabilities with practical location utilities, offering users a comprehensive platform for geographic discovery and analysis.</p>
-            <div class="project-tech">
-              <span>JavaScript</span>
-              <span>HTML5/CSS3</span>
-              <span>Mapbox GL JS</span>
-              <span>OpenWeatherMap API</span>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Expense Tracker -->
-        <div class="project-card" data-category="javascript" data-aos="fade-up" data-aos-delay="100">
-          <div class="project-image">
-            <img src="/Resource/tracker.jpg" alt="Expense Tracker">
-            <div class="project-links">
-              <a href="https://github.com/Mugambidev/Tracker" target="_blank"><i class="fab fa-github"></i></a>
-              <a href="/Resource/tracker.webm" class="project-demo">Watch Demo</a>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>Expense Tracker</h3>
-            <p>A responsive, single-page web application that helps users track and analyze their personal expenses.</p>
-            <div class="project-tech">
-              <span>JavaScript</span>
-              <span>CSS Grid</span>
-              <span>Bootstrap</span>
-            </div>
-          </div>
-        </div>
-        
-        <!-- EcoFarms Meru -->
-        <div class="project-card" data-category="javascript" data-aos="fade-up" data-aos-delay="200">
-          <div class="project-image">
-            <img src="/Resource/eco.png" alt="EcoFarms Meru">
-            <div class="project-links">
-              <a href="https://github.com/Mugambidev/Ecofarms" target="_blank"><i class="fab fa-github"></i></a>
-              <a href="/Resource/ecofarms.webm" class="project-demo">Watch Demo</a>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>EcoFarms Meru</h3>
-            <p>A comprehensive, responsive website for a sustainable coffee farm in Kenya.</p>
-            <div class="project-tech">
-              <span>HTML5, CSS3</span>
-              <span>JavaScript</span>
-              <span>Google Maps API</span>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Renta Flow -->
-        <div class="project-card" data-category="fullstack" data-aos="fade-up" data-aos-delay="300">
-          <div class="project-image">
-            <img src="/Resource/nyumba.jpg" alt="Renta Flow">
-            <div class="project-links">
-              <a href="https://github.com/Mugambidev/rentaflow" target="_blank"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>Renta Flow</h3>
-            <p>RentaFlow is a comprehensive property management web application I developed to streamline rental property operations. This full-stack solution handles tenant management, payments, communications, and visitor tracking through an intuitive dashboard interface.</p>
-            <div class="project-tech">
-              <span>HTML5, CSS3, JavaScript (ES6+)</span>
-              <span>Browser localStorage</span>
-              <span>Axios for HTTP requests</span>
-              <span>Node.js/Express</span>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Whack-a-Mole -->
-        <div class="project-card" data-category="javascript" data-aos="fade-up" data-aos-delay="400">
-          <div class="project-image">
-            <img src="/Resource/supermario.png" alt="Whack-a-Mole">
-            <div class="project-links">
-              <a href="https://github.com/Mugambidev/Whack-a-Mole" target="_blank"><i class="fab fa-github"></i></a>
-              <a href="/Resource/whack-a-mole.webm" class="project-demo">Watch Demo</a>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>Whack-a-Mole</h3>
-            <p>Whack-A-Mole is a nostalgic twist on the classic arcade game with Mario-themed elements. Developed an interactive browser-based Whack-a-Mole game featuring Super Mario characters. Players score points by clicking on Monty Moles while avoiding dangerous Piranha Plants.</p>
-            <div class="project-tech">
-              <span>JavaScript Logic</span>
-              <span>HTML & DOM Manipulation</span>
-              <span>Game Development</span>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Chat Bot -->
-        <div class="project-card" data-category="fullstack" data-aos="fade-up" data-aos-delay="500">
-          <div class="project-image">
-            <img src="/Resource/project-chatbot.jpg" alt="Chat Bot">
-          </div>
-          <div class="project-content">
-            <h3>AI Chat Bot</h3>
-            <p>Conversational AI interface with natural language processing capabilities.</p>
-            <div class="project-tech">
-              <span>JavaScript</span>
-              <span>Node.js</span>
-              <span>NLP</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      
-      <div class="view-more" data-aos="fade-up">
-        <a href="https://github.com/Mugambidev" target="_blank" class="btn btn-outline">View All Projects on GitHub</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section id="skills" class="skills" style="--delay: 4">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <h2 class="section-title">Technical Skills</h2>
-        <p class="section-subtitle">Technologies I work with</p>
-      </div>
-      
-      <div class="skills-grid">
-        <div class="skills-column" data-aos="fade-up">
-          <h3 class="skills-category">Frontend</h3>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span>JavaScript (ES6+)</span>
-              <span>95%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-progress" data-width="95%"></div>
-            </div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span>React</span>
-              <span>85%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-progress" data-width="85%"></div>
-            </div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span>HTML5 & CSS3</span>
-              <span>90%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-progress" data-width="90%"></div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="skills-column" data-aos="fade-up" data-aos-delay="100">
-          <h3 class="skills-category">Backend</h3>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span>Node.js</span>
-              <span>75%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-progress" data-width="88%"></div>
-            </div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span>Python</span>
-              <span>80%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-progress" data-width="80%"></div>
-            </div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span>RESTful APIs</span>
-              <span>80%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-progress" data-width="85%"></div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="skills-column" data-aos="fade-up" data-aos-delay="200">
-          <h3 class="skills-category">Tools & Others</h3>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span>Git & GitHub</span>
-              <span>70%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-progress" data-width="90%"></div>
-            </div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span>Docker</span>
-              <span>65%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-progress" data-width="75%"></div>
-            </div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span>UI/UX Design</span>
-              <span>80%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-progress" data-width="80%"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience -->
-  <section id="experience" class="experience" style="--delay: 5">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <h2 class="section-title">Professional Journey</h2>
-        <p class="section-subtitle">My career path and education</p>
-      </div>
-      
-      <div class="timeline">
-        <div class="timeline-item" data-aos="fade-up">
-          <div class="timeline-date">2025</div>
-          <div class="timeline-content">
-            <h3>PowerApps Developer</h3>
-            <h4>M365Connect</h4>
-            <p>Designed and deployed custom Power Apps to automate environmental data collection, developed AI-driven chatbot integrations for sustainability programs, integrated Power Automate workflows to streamline reporting, leveraged Power BI for real-time data visualization, and collaborated with stakeholders to enhance digital solutions for environmental monitoring.</p>
-          </div>
-        </div>
-        
-        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
-          <div class="timeline-date">Present</div>
-          <div class="timeline-content">
-            <h3>Freelance Software Developer</h3>
-            <p>Collaborated with startups and SMEs to design, develop, and deploy custom software solutions using JavaScript, React, Python, Power Apps, Copilot Studio, Power Automate, and SQL, ensuring scalability, automation, security, and data-driven insights.</p>
-          </div>
-        </div>
-        
-        <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
-          <div class="timeline-date">2023 - 2024</div>
-          <div class="timeline-content">
-            <h3>AI Tutor</h3>
-            <h4>Mindrift</h4>
-            <p>Fine-tuned AI models by providing high-quality data annotation, crafted and evaluated AI-generated content through prompt engineering, conducted AI research to enhance automation and predictive capabilities, and collaborated with technical teams to improve model performance.</p>
-          </div>
-        </div>
-        
-        <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
-          <div class="timeline-date">2022 - 2024</div>
-          <div class="timeline-content">
-            <h3>Computer Science</h3>
-            <h4>Moringa School</h4>
-            <p>Specialized in software engineering and web technologies, graduated with honors.</p>
-          </div>
-        </div>
-        
-          <!-- Timeline Item (Example) -->
-          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
-            <div class="timeline-date">2023 - 2024</div>
-            <div class="timeline-content">        
-          <!-- Download CV Button -->
-          <div class="cv-download-cta">
-            <a href="/Resource/IAN MUGAMBI – CURRICULUM VITAE.pdf" download="Ian_Mugambi_CV.pdf">
-              <i class="fas fa-download"></i> Download Full CV (PDF)
-            </a>
-            <p class="small-note">For a comprehensive overview of my skills, education, and professional background, download my full CV below.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CV Section -->
-<!-- <section id="cv" class="cv" style="--delay: 6">
-  <div class="container">
-    <div class="section-header" data-aos="fade-up">
-      <h2 class="section-title">Curriculum Vitae</h2>
-      <p class="section-subtitle">My professional background and qualifications</p>
-    </div>
-        <div class="cv-overlay">
-          <a href="/Resource/IAN%20MUGAMBI%20%E2%80%93%20CURRICULUM%20VITAE.pdf" 
-             class="btn btn-primary" 
-             download="Ian-Mugambi-CV.pdf">Download CV</a>
-        </div>
-      </div>
+      <svg class="map" viewBox="0 0 800 720" role="img" aria-label="Contour map with a survey line linking five career points: surveying in 2020, operations in 2022, freelance software and AI training in 2023, and Power Platform in 2025">
+        <image href="assets/terrain.svg" width="800" height="720"/>
+        <polyline class="line" points="190,590 285,455 400,375 480,235 610,150"/>
+        <g class="stations">
+          <g transform="translate(190 590)"><path d="M0-15 14 10-14 10z"/><circle r="3"/><text x="26" y="8">Land surveying, 2020</text></g>
+          <g transform="translate(285 455)"><path d="M0-15 14 10-14 10z"/><circle r="3"/><text x="26" y="14">Operations, 2022</text></g>
+          <g transform="translate(400 375)"><path d="M0-15 14 10-14 10z"/><circle r="3"/><text x="26" y="14">Software and GIS, 2023</text></g>
+          <g transform="translate(480 235)"><path d="M0-15 14 10-14 10z"/><circle r="3"/><text x="26" y="14">AI training, 2023</text></g>
+          <g transform="translate(610 150)"><path d="M0-15 14 10-14 10z"/><circle r="3"/><text x="0" y="-28" text-anchor="middle">Power Platform, 2025</text></g>
+        </g>
+      </svg>
     </div>
   </div>
-</section> -->
 
+  <main id="main">
+    <section class="band" id="work">
+      <h2>Work</h2>
 
-  <!-- Testimonials -->
-  <section class="testimonials" style="--delay: 6">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <h2 class="section-title">Client Testimonials</h2>
-        <p class="section-subtitle">What people say about my work</p>
-      </div>
-      
-      <div class="testimonial-slider" data-aos="fade-up" data-aos-delay="100">
-        <div class="testimonial-card active">
-          <div class="testimonial-content">
-            <p>Working with Ian on our website was an outstanding experience. He took the time to deeply understand our vision and transformed it into a clean, functional, and visually stunning platform that exceeded our expectations.</p>
-          </div>
-          <div class="testimonial-author">
-            <img src="/Resource/eco.png" alt="Kinoti Geoffrey">
-            <div>
-              <h4>Kinoti Geoffrey</h4>
-              <p>Founder, EcoFarms</p>
-            </div>
-          </div>
+      <article class="feature">
+        <video controls preload="none" playsinline poster="assets/geopulse.jpg" aria-label="GeoPulse demo, no sound">
+          <source src="assets/geopulse.mp4" type="video/mp4">
+        </video>
+        <div>
+          <h3>GeoPulse</h3>
+          <p>A map explorer for finding places, reading coordinates and local weather, measuring distances and planning routes.</p>
+          <p>A small Go server delivers the app and keeps the weather API key out of the browser.</p>
+          <p class="tech">Go, JavaScript, Mapbox</p>
+          <a href="https://github.com/Mugambidev/GeoPulse">GeoPulse code on GitHub</a>
         </div>
-        
-        <div class="testimonial-card">
-          <div class="testimonial-content">
-            <p>Working with Ian was a game-changer for Karanja Realty. He developed a seamless, user-friendly website that made it effortless for our clients to pay rent and other fees via NyumbaCare. His expertise in web development and payment integrations ensured a smooth, secure, and efficient platform that has greatly improved our operations. I highly recommend him to anyone looking for a skilled developer!</p>
-          </div>
-          <div class="testimonial-author">
-            <img src="Resource/nyumba.jpg" alt="Daniel Karanja">
-            <div>
-              <h4>Daniel Karanja</h4>
-              <p>CEO, Karanja Realty</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+      </article>
 
-  <!-- Contact -->
-  <section id="contact" class="contact" style="--delay: 7">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <h2 class="section-title">Get In Touch</h2>
-        <p class="section-subtitle">Let's build something amazing together</p>
+      <div class="pair">
+        <article>
+          <img src="assets/ollama-assistant.jpg" width="956" height="556" loading="lazy" alt="Ollama Assistant with buttons for writing, code, document questions and debugging">
+          <h3>Ollama Assistant</h3>
+          <p>A web interface for AI models that run on your own computer. It helps with writing and code, and answers questions about your documents.</p>
+          <p class="tech">Python, Flask, Ollama, LlamaIndex</p>
+          <a href="https://github.com/Mugambidev/ollama-assistant">Ollama Assistant code on GitHub</a>
+        </article>
+        <article>
+          <img src="assets/rentaflow.jpg" width="1200" height="698" loading="lazy" alt="RentaFlow dashboard with sample figures for rent due, messages, visitors and a contract">
+          <h3>RentaFlow</h3>
+          <p>A rental management app for contracts, payments, messages and visitor logs. Shown here with sample data.</p>
+          <p class="tech">JavaScript, Node.js, Express, MongoDB</p>
+          <a href="https://github.com/Mugambidev/rentaflow">RentaFlow code on GitHub</a>
+        </article>
       </div>
-      
-      <div class="contact-content">
-        <div class="contact-info" data-aos="fade-right">
-          <div class="contact-item">
-            <i class="fas fa-envelope"></i>
-            <div>
-              <h4>Email</h4>
-              <a href="mailto:kinotimoe@gmail.com">kinotimoe@gmail.com</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-phone"></i>
-            <div>
-              <h4>Phone</h4>
-              <a href="tel:+254704409735">+254 704 409 735</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-map-marker-alt"></i>
-            <div>
-              <h4>Location</h4>
-              <p>Nairobi, Kenya</p>
-            </div>
-          </div>
-          <div class="contact-social">
-            <a href="https://wa.me/254704409735" target="_blank"><i class="fab fa-whatsapp"></i></a>
-            <a href="https://www.linkedin.com/in/ian-mugambi" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://github.com/Mugambidev" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://twitter.com/DemocrAfric" target="_blank"><i class="fab fa-twitter"></i></a>
-          </div>
+
+      <h3 class="more">Smaller builds</h3>
+      <div class="trio">
+        <article>
+          <video controls preload="none" playsinline poster="assets/ecofarms.jpg" aria-label="EcoFarms Meru demo, no sound"><source src="assets/ecofarms.mp4" type="video/mp4"></video>
+          <h4>EcoFarms Meru</h4>
+          <p>A website for a coffee farm, with tours and subscriptions.</p>
+          <a href="https://github.com/Mugambidev/Ecofarms">EcoFarms code</a>
+        </article>
+        <article>
+          <video controls preload="none" playsinline poster="assets/expense-tracker.jpg" aria-label="Expense tracker demo, no sound"><source src="assets/expense-tracker.mp4" type="video/mp4"></video>
+          <h4>Expense tracker</h4>
+          <p>Monthly spending by category, with CSV export.</p>
+          <a href="https://github.com/Mugambidev/Tracker">Expense tracker code</a>
+        </article>
+        <article>
+          <video controls preload="none" playsinline poster="assets/whack-a-mole.jpg" aria-label="Whack-a-Mole demo, no sound"><source src="assets/whack-a-mole.mp4" type="video/mp4"></video>
+          <h4>Whack-a-Mole</h4>
+          <p>A browser game: hit the moles, avoid the plants.</p>
+          <a href="https://github.com/Mugambidev/Whack-a-Mole">Whack-a-Mole code</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="band tint" id="experience">
+      <div class="split">
+        <div>
+          <h2>Experience</h2>
+          <ol class="jobs">
+            <li><p class="when">Jan to Apr 2025</p><div><h3>Power Platform developer and business analyst</h3><p class="where">M365Connect, remote</p><p>Built Power Apps for onboarding and document management, automated the workflows behind them, and made Power BI dashboards for tracking interns’ progress.</p></div></li>
+            <li><p class="when">Sep 2023 to Jan 2024</p><div><h3>AI tutor and trainer</h3><p class="where">Toloka / Mindrift, remote</p><p>Trained language models for accuracy, gave structured feedback and developed prompting strategies.</p></div></li>
+            <li><p class="when">Feb 2023 to now</p><div><h3>Freelance software developer and GIS specialist</h3><p class="where">Nairobi</p><p>Build web apps with live mapping data, including GeoPulse and dashboards for conservation use.</p></div></li>
+            <li><p class="when">Mar 2022 to Nov 2023</p><div><h3>Growth operations analyst</h3><p class="where">Invisible Technologies, remote</p><p>Analysed client data and wrote the reports teams used to make decisions.</p></div></li>
+            <li><p class="when">Mar 2020 to Mar 2022</p><div><h3>Land surveyor and cartographer</h3><p class="where">Ministry of Lands, Nairobi</p><p>Made topographic maps with AutoCAD, ArcGIS and GPS, and supported drone and LiDAR surveys.</p></div></li>
+          </ol>
         </div>
-        
-        <form id="contact-form" class="contact-form" data-aos="fade-left">
-          <div class="form-group">
-            <input type="text" name="name" placeholder="Your Name" required>
-          </div>
-          <div class="form-group">
-            <input type="email" name="email" placeholder="Your Email" required>
-          </div>
-          <div class="form-group">
-            <textarea name="message" placeholder="Your Message" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary">Send Message</button>
+        <aside>
+          <img src="assets/ian.jpg" width="900" height="1100" loading="lazy" alt="Ian Mugambi, smiling in sunglasses and a white shirt on a city street">
+          <h3>Skills</h3>
+          <dl>
+            <dt>Code</dt><dd>Go, Python, JavaScript, React, SQL</dd>
+            <dt>Maps</dt><dd>Mapbox, ArcGIS, QGIS, AutoCAD, Google Earth Engine</dd>
+            <dt>Automation</dt><dd>Power Apps, Power Automate, Power BI, SharePoint</dd>
+            <dt>AI</dt><dd>Ollama, LlamaIndex, prompt engineering</dd>
+          </dl>
+          <h3>Education</h3>
+          <p>Software Engineering, Moringa School, 2024</p>
+          <p>Associate Degree in Land Surveying and Cartography, Regional Centre Training Institute, 2022</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="band deep" id="contact">
+      <div class="split">
+        <div>
+          <h2>Tell me what you need built</h2>
+          <p>Send a message here, or reach me directly.</p>
+          <ul class="reach">
+            <li><a href="mailto:kinotimoe@gmail.com">kinotimoe@gmail.com</a></li>
+            <li><a href="https://wa.me/254704409735">WhatsApp +254 704 409 735</a></li>
+            <li><a href="https://www.linkedin.com/in/ian-mugambi">LinkedIn</a></li>
+            <li><a href="https://github.com/Mugambidev">GitHub</a></li>
+          </ul>
+        </div>
+        <form id="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" maxlength="100" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" maxlength="5000" required></textarea>
+          <button class="button" type="submit">Send message</button>
+          <p id="form-status" role="status"></p>
         </form>
       </div>
-    </div>
-  </section>
+      <footer>© 2026 Ian Mugambi</footer>
+    </section>
+  </main>
 
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-brand">
-          <a href="#home" class="navbar-brand">
-            <span class="logo-icon">IM</span>
-            <span class="logo-text">Ian Mugambi</span>
-          </a>
-          <p>Building digital experiences that drive results.</p>
-        </div>
-        <div class="footer-links">
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-links">
-          <h4>Services</h4>
-          <ul>
-            <li><a href="#contact">Web Development</a></li>
-            <li><a href="#contact">UI/UX Design</a></li>
-            <li><a href="#contact">Backend Development</a></li>
-            <li><a href="#contact">Consulting</a></li>
-          </ul>
-        </div>
-        <div class="footer-project">
-          <h4>Currently Working On</h4>
-          <p><a href="https://github.com/Mugambidev/rentaflow" target="_blank">RentaFlow 2.0</a>: Upgrading the property management system with React + Firebase.</p>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2025 Ian Mugambi. All Rights Reserved.</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Back to Top -->
-  <a href="#home" class="back-to-top" aria-label="Back to top">
-    <i class="fas fa-arrow-up"></i>
-  </a>
-
-  <!-- Cursor Elements -->
-  <div class="cursor"></div>
-  <div class="cursor-follower"></div>
-
-  <!-- Scripts -->
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
