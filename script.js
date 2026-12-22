@@ -242,8 +242,6 @@ document.addEventListener('DOMContentLoaded', function() {
     message: formData.get('message')?.trim() || null
   };
 
-  console.log('Form values:', formValues); // Debug log
-
   // Validation
   if (!formValues.name || !formValues.email || !formValues.message) {
     alert('Please fill in ALL required fields');
@@ -252,16 +250,14 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // Send to server
   try {
-    const response = await fetch('http://localhost:3000/send-email', {
+    const response = await fetch('/api/send-email', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(formValues)
     });
 
-    if (!response.ok) throw new Error('Server error');
-    
-    const result = await response.json();
-    if (result.success) {
+    const result = await response.json().catch(() => ({}));
+    if (response.ok && result.success) {
       alert('Message sent!');
       form.reset();
     } else {
@@ -269,7 +265,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   } catch (error) {
     console.error('Error:', error);
-    alert(error.message || 'Error sending message');
+    alert(`${error.message}. You can also email me at kinotimoe@gmail.com.`);
   }
 });
 
