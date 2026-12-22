@@ -1,6 +1,6 @@
 const nodemailer = require('nodemailer');
 
-const EMAIL_USER = process.env.EMAIL_USER || 'imugambi647@gmail.com';
+const EMAIL_USER = process.env.EMAIL_USER || 'kinotimoe@gmail.com';
 const LIMITS = { name: 100, email: 254, message: 5000 };
 
 const clean = (value) => (typeof value === 'string' ? value.trim() : '');
